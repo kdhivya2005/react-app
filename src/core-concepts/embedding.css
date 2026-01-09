@@ -1,0 +1,11 @@
+.title {
+    color: green;
+}
+
+.btn{
+    padding: 10px;
+    margin: 10px;
+    border-radius: 3px;
+    border: none;
+    background-color: chartreuse;
+}
